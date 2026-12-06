@@ -4,11 +4,11 @@ Read me .md
 
 # Student Information
 
-# Student Name: Muqaddas Majeed
-# Roll Number: 2025-SE-17
-# Course: Software Design & Architecture
-# Semester: 3rd Semester
-# Lab: Architectural Refactoring & Cohesion Analysis
+ Student Name: Muqaddas Majeed
+ Roll Number: 2025-SE-17
+ Course: Software Design & Architecture
+ Semester: 3rd Semester
+ Lab: Architectural Refactoring & Cohesion Analysis
 
 
 # 1. Cohesion Diagnosis
