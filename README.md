@@ -36,7 +36,7 @@ The system is divided into smaller classes according to their responsibilities. 
 
 # 5. Sequential Cohesion Workflow
 
-"Sequential Activity Diagram" (Activity-Diagram.png)
+"Sequential Activity Diagram" (Activity Diagram.pdf)
 
 The workflow demonstrates sequential cohesion because the output of each activity becomes the input required by the next activity.
 
