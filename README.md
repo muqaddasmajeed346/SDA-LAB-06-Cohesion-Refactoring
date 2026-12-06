@@ -18,13 +18,13 @@ The current HostelSuperSystem has low cohesion and can mainly be described as Co
 
 # 2. High-Cohesion Grouping
 
-    
-Class|               Attributes|                                            Operations|                                           Cohesion
-StudentManagement|  studentName, studentRollNo, roomNumber|                assignRoomToStudent(), issueGymMembershipCard()|        Informational
-MessManagement|    breakfastMenu, vegetableStockKg|                        cookDailyBreakfast(), orderVegetablesFromMarket()|         Informational
-FinanceAndBilling|   electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay| generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt()|   Informational
-FacilityMaintenance|   wifiRouterStatus|                                    repairBrokenWiFiRouter()|                                                      Functional
+Class| Attributes| Operations| Cohesion
+StudentManagement| studentName, studentRollNo, roomNumber| assignRoomToStudent(), issueGymMembershipCard()| Informational
+MessManagement| breakfastMenu, vegetableStockKg| cookDailyBreakfast(), orderVegetablesFromMarket()| Informational
+FinanceAndBilling| electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay| generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt()| Informational
+FacilityMaintenance| wifiRouterStatus| repairBrokenWiFiRouter()| Functional
 
+                                                                                     
 
 # 3. Before Refactoring
 
