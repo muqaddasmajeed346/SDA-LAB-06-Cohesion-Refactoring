@@ -4,16 +4,21 @@ Read me .md
 
 # Student Information
 
- Student Name: Muqaddas Majeed br
- Roll Number: 2025-SE-17 br
- Course: Software Design & Architecture br
- Semester: 3rd Semester br
- Lab: Architectural Refactoring & Cohesion Analysis br
+ # Student Name: Muqaddas Majeed 
+ # Roll Number: 2025-SE-17 
+ # Course: Software Design & Architecture 
+ # Semester: 3rd Semester 
+ # Lab: Architectural Refactoring & Cohesion Analysis 
 
 
-# 1. Cohesion Diagnosis
+## 2. High-Cohesion Grouping
 
-The current HostelSuperSystem has low cohesion and can mainly be described as Coincidental Cohesion. It contains many unrelated responsibilities such as room allocation, meal preparation, electricity billing, gym membership, Wi-Fi maintenance, salary calculation, fee receipts, and vegetable ordering inside one class. These responsibilities do not have a single focused purpose, which makes the system difficult to maintain and modify. The system can be improved by dividing it into smaller high-cohesion classes.
+| Class | Attributes | Operations | Cohesion |
+|---|---|---|---|
+| StudentManagement | studentName, studentRollNo, roomNumber | assignRoomToStudent(), issueGymMembershipCard() | Informational |
+| MessManagement | breakfastMenu, vegetableStockKg | cookDailyBreakfast(), orderVegetablesFromMarket() | Informational |
+| FinanceAndBilling | electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay | generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt() | Informational |
+| FacilityMaintenance | wifiRouterStatus | repairBrokenWiFiRouter() | Functional |
 
 
 # 2. High-Cohesion Grouping
