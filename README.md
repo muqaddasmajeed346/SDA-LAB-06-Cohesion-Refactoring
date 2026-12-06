@@ -20,17 +20,7 @@ Read me .md
 | FinanceAndBilling | electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay | generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt() | Informational |
 | FacilityMaintenance | wifiRouterStatus | repairBrokenWiFiRouter() | Functional |
 
-
-# 2. High-Cohesion Grouping
-
-Class| Attributes| Operations| Cohesion
-StudentManagement| studentName, studentRollNo, roomNumber| assignRoomToStudent(), issueGymMembershipCard()| Informational
-MessManagement| breakfastMenu, vegetableStockKg| cookDailyBreakfast(), orderVegetablesFromMarket()| Informational
-FinanceAndBilling| electricityUnitsUsed, feeAmountPaid, wardenMonthlyPay| generateElectricityBill(), calculateWardenSalary(), printStudentFeeReceipt()| Informational
-FacilityMaintenance| wifiRouterStatus| repairBrokenWiFiRouter()| Functional
-
                                                                                      
-
 # 3. Before Refactoring
 
 "Before Refactoring" (Diagram A.pdf)
